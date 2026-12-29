@@ -82,7 +82,7 @@
 
 <main id="inicio">
   <div class="resumo">
-    <p><strong>Em resumo:</strong> o GRFISH funciona sem conta e sem login. Seus registros ficam no seu aparelho e não são enviados para nós. O aplicativo não exibe anúncios, não usa ferramentas de análise de uso nem de relatório de falhas e não vende dados. Algumas funções, como a previsão do tempo, o mapa e, na versão de teste com assinatura, a conferência do Premium, consultam serviços externos pela internet, como explicado abaixo.</p>
+    <p><strong>Em resumo:</strong> o GRFISH funciona sem conta e sem login. Seus registros ficam no seu aparelho e não são enviados para nós. O aplicativo não exibe anúncios, não usa ferramentas de análise de uso nem de relatório automático de falhas e não vende dados. Algumas funções, como a previsão do tempo, o mapa e, na versão de teste com assinatura, a conferência do Premium, consultam serviços externos pela internet, como explicado abaixo.</p>
   </div>
 
   <nav aria-label="Seções">
@@ -149,12 +149,13 @@
           <tr><td>Mapa dos locais de pesca</td><td>OpenFreeMap, com dados do OpenStreetMap</td><td>Pedidos das imagens do mapa da área exibida na tela</td></tr>
           <tr><td>Cidade e estado da captura</td><td>Serviço de endereços do próprio Android (normalmente do Google)</td><td>A coordenada obtida, quando você usa "Usar minha localização" ao registrar uma captura</td></tr>
           <tr><td>Assinatura Premium (somente na versão de teste com assinatura)</td><td>RevenueCat (EUA) e Google Play</td><td>Um código criado pelo aplicativo, os dados da compra e da assinatura e dados técnicos do aparelho</td></tr>
-          <tr><td>Verificar atualizações</td><td>Expo (serviço de atualizações do aplicativo)</td><td>Dados técnicos da versão e do sistema, com um código aleatório, somente quando você toca no botão de verificar atualizações</td></tr>
+          <tr><td>Verificar atualizações</td><td>Expo (serviço de atualizações do aplicativo)</td><td>Dados técnicos da versão e do sistema, com um código aleatório e, se houver, a descrição de um erro anterior do sistema de atualizações, somente quando você toca no botão de verificar atualizações</td></tr>
           <tr><td>Links externos</td><td>Site do link (por exemplo, órgãos públicos ou pesquisa de imagens de espécies)</td><td>O acesso ao endereço que você escolheu abrir</td></tr>
         </tbody>
       </table>
     </div>
     <p>A pesquisa de cidades da previsão do tempo é feita no próprio aparelho, sem internet. Nenhum nome ou outro dado do seu perfil acompanha essas consultas. Como em qualquer acesso à internet, esses serviços recebem o endereço IP do aparelho e podem registrá-lo conforme as próprias políticas de privacidade, que recomendamos consultar. Não temos controle sobre o que esses serviços registram.</p>
+    <p>Se o sistema de atualizações falhar ao iniciar, a descrição técnica do erro fica guardada no aparelho. Ela só é enviada ao Expo se você tocar no botão de verificar atualizações, e serve para identificar o problema. O GRFISH não envia relatórios de falhas automaticamente.</p>
     <h3>Versão de teste com assinatura</h3>
     <p>A compra é feita pela Google Play. Não recebemos nem armazenamos o número do seu cartão. O RevenueCat confere, para nós, se existe uma assinatura ativa. Para isso, o aplicativo cria um código que não contém o seu nome, mas permite reconhecer a mesma instalação. A consulta acontece mesmo sem assinatura. Não enviamos ao RevenueCat o seu perfil, suas capturas, suas fotos ou seus locais de pesca.</p>
     <p>Para manter a assinatura atualizada, a Google Play também envia avisos sobre compras, renovações, cancelamentos, expirações e reembolsos, mesmo com o aplicativo fechado. Esses avisos passam pelo Google Cloud Pub/Sub, em um projeto nosso, e chegam ao RevenueCat. Eles contêm a identificação do aplicativo, o tipo e o horário da mudança e códigos da compra ou do pedido. Em casos de reembolso, podem trazer também o motivo e um código embaralhado ligado à compra. Os avisos não trazem o seu nome, o seu e-mail, o número do cartão ou os registros do diário.</p>
